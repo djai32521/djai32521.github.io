@@ -109,7 +109,7 @@
 <h3><a href="/Synthwave_Runner/">신스웨이브 러너</a></h3>
 <p>80년대 신스웨이브 감성의 3D 무한 러너. 3차선 네온 고속도로에서 장애물을 피하고 점프하며 코인을 모으고, 차고에서 업그레이드하세요. Gemini가 오늘의 코스·미션을 만들고 AI 라디오 DJ가 질주를 중계합니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 11가지</summary><dl><dt>🛣️ 3D 무한 러너</dt><dd>Three.js 장면: 흐르는 네온 그리드 바닥, 3차선 도로, 줄무늬 태양, 와이어프레임 산, 별</dd><dt>🚗 조작</dt><dd>차선 변경(←/→, A/D, 스와이프)과 점프(↑, W, Space). 낮은 바리케이드는 점프, 높은 벽은 차선 변경</dd><dt>⚡ 파워업</dt><dd>🧲 자석(코인 끌어오기) · 🛡️ 실드(한 번 막아 줌) · ✖️2 코인 두 배</dd><dt>🧠 AI 코스 디자이너</dt><dd>분위기 문장(&quot;비 오는 새벽 드라이브, 어렵게&quot;)을 넣으면 Gemini가 11가지 구간 패턴의 순서·팔레트 4종 중 하나·미션 3개를 구조화 출력(JSON, enum 제한)으로 설계</dd><dt>🎯 미션</dt><dd>코인 n개 · n미터 · 점프 n번 · 파워업 n개. 완료하면 보너스 코인</dd><dt>🛠️ 차고(상점)</dt><dd>자석 강화 · 출발 실드 · 더블 강화 · 헤드 스타트(3초 무적) + 차체 네온 색 3종</dd><dt>📻 AI 라디오 DJ</dt><dd>게임 오버 후 거리·코인·점프·미션 기록을 읽고 '신스웨이브 FM' DJ 멘트로 중계</dd><dt>🎵 음악</dt><dd>음원 파일 없이 WebAudio로 실시간 합성한 112BPM 신스웨이브 루프(킥·스네어·베이스·아르페지오·패드)</dd><dt>📱 모바일</dt><dd>스와이프 + 화면 버튼, 세로 화면에서는 시야각 자동 확대</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd><dt>🔒 개인정보</dt><dd>서버 없음. 기록·코인·업그레이드·API 키 모두 브라우저 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Synthwave_Runner/">실행</a><a href="/Synthwave_Runner/?demo">데모</a><a href="https://youtu.be/0zZXv_G7xW0">영상</a><a href="https://github.com/djai32521/Synthwave_Runner">소스</a></p>
+<p class="links"><a href="/Synthwave_Runner/">실행</a><a href="/Synthwave_Runner/?demo">데모</a><a href="https://dijoy.tistory.com/125">제작 글</a><a href="https://youtu.be/0zZXv_G7xW0">영상</a><a href="https://github.com/djai32521/Synthwave_Runner">소스</a></p>
 </article>
 <article class="card" id="Neon_Snake_3D">
 <a class="shot" href="/Neon_Snake_3D/"><img src="/img/Neon_Snake_3D.jpg" alt="네온 스네이크 3D 화면" width="640" height="336" loading="lazy"></a>
@@ -130,14 +130,14 @@
 <h3><a href="/Bubble_Slingshot/">버블 슬링샷</a></h3>
 <p>바닷속 산호초에서 새총으로 버블을 쏘아 같은 색 3개를 터뜨리는 버블 슈터 웹 게임. 마우스·터치·키보드, 그리고 웹캠 손 추적(선택)으로 조준하고, Gemini 문어 선장이 다음 샷을 조언하고 테마 스테이지를 만들어 줍니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 9가지</summary><dl><dt>🎯 새총 조준</dt><dd>새총을 뒤로 끌었다 놓기(드래그), 화면 클릭/탭으로 바로 발사, 키보드 ← → + Space</dd><dt>✋ 손 추적(선택)</dt><dd>MediaPipe Hand Landmarker — 엄지·검지를 오므려 잡고, 당겼다 놓으면 발사. 카메라 영상은 브라우저 안에서만 처리</dd><dt>🫧 버블 슈터 규칙</dt><dd>육각 격자, 벽 튕기기, 같은 색 3개 이상 팡, 천장과 끊긴 버블 낙하 보너스, 6번 실패 시 천장 하강</dd><dt>🤖 AI 샷 어드바이저</dt><dd>게임이 각도 110여 개를 시뮬레이션해 후보 7개(착지 칸·터지는 수·낙하 수·벽 튕김)를 만들고, Gemini가 다음 버블과 천장 압박까지 고려해 하나를 골라 이유와 팁을 JSON으로 설명 → 금색 점선으로 표시</dd><dt>✨ AI 스테이지</dt><dd>&quot;수박&quot;, &quot;무지개&quot; 같은 테마를 적으면 Gemini가 육각 격자 문자열(R O Y G B P)로 그림 스테이지를 디자인</dd><dt>🪸 기본 스테이지 5개</dt><dd>산호초 입구 · 해초 숲 · 하트 바위 · 진주 동굴 · 심해 왕국</dd><dt>🔊 효과음</dt><dd>WebAudio 합성(음소거 버튼)</dd><dt>📱 모바일 · 🌐 한/영</dt><dd>터치 조작, 반응형, ?lang=en</dd><dt>🔒 개인정보</dt><dd>서버 없음. API 키·최고 점수는 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Bubble_Slingshot/">실행</a><a href="/Bubble_Slingshot/?demo">데모</a><a href="https://youtu.be/U9ode_-p1NA">영상</a><a href="https://github.com/djai32521/Bubble_Slingshot">소스</a></p>
+<p class="links"><a href="/Bubble_Slingshot/">실행</a><a href="/Bubble_Slingshot/?demo">데모</a><a href="https://dijoy.tistory.com/119">제작 글</a><a href="https://youtu.be/U9ode_-p1NA">영상</a><a href="https://github.com/djai32521/Bubble_Slingshot">소스</a></p>
 </article>
 <article class="card" id="Dino_Jump">
 <a class="shot" href="/Dino_Jump/"><img src="/img/Dino_Jump.jpg" alt="다이노 점프 화면" width="640" height="336" loading="lazy"></a>
 <h3><a href="/Dino_Jump/">다이노 점프</a></h3>
 <p>웹캠 앞에서 진짜로 점프하고 앉아서 선인장과 새를 피하는 사막 러너 웹 게임. 키보드·터치로도 플레이할 수 있고, Gemini가 테마 코스를 설계하고 달리기 기록을 분석해 코칭합니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 9가지</summary><dl><dt>🏃 사막 러너</dt><dd>노을 진 사막을 끝없이 달리며 선인장·회전초·새를 피하기. 속도가 점점 빨라짐(360→760)</dd><dt>📷 몸으로 점프</dt><dd>MediaPipe Pose Landmarker(lite)가 어깨 높이 변화를 감지 → 제자리 점프 = 점프, 앉기 = 숙이기. 시작 시 기준 자세 보정</dd><dt>⌨️ 대체 조작</dt><dd>Space·↑ 점프(길게 누르면 더 높이), ↓ 숙이기, 화면 탭 점프 + ⬇ 버튼</dd><dt>🗺️ AI 코스 디자이너</dt><dd>&quot;새 떼 주의보&quot;처럼 테마를 말하면 Gemini가 장애물 종류와 간격(초)을 JSON 패턴으로 설계</dd><dt>🧢 AI 러닝 코치</dt><dd>점프 거리 평균, 이른/늦은 점프 수, 부딪힌 장애물을 보내면 등급(S~C) + 총평 + 팁 3개 + 연습 과제</dd><dt>⭐ 별 아치</dt><dd>별 5개를 점프로 먹으면 +50점</dd><dt>🎨 그림 파일 0개</dt><dd>공룡·선인장·새·배경 모두 캔버스 도형으로 그림. WebAudio 효과음</dd><dt>📱 모바일 · 🌐 한/영</dt><dd>반응형, ?lang=en</dd><dt>🔒 개인정보</dt><dd>카메라 영상은 브라우저 안에서만 쓰이고 전송되지 않음. API 키는 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Dino_Jump/">실행</a><a href="/Dino_Jump/?demo">데모</a><a href="https://youtu.be/qigREJADmfw">영상</a><a href="https://github.com/djai32521/Dino_Jump">소스</a></p>
+<p class="links"><a href="/Dino_Jump/">실행</a><a href="/Dino_Jump/?demo">데모</a><a href="https://dijoy.tistory.com/120">제작 글</a><a href="https://youtu.be/qigREJADmfw">영상</a><a href="https://github.com/djai32521/Dino_Jump">소스</a></p>
 </article>
 <article class="card" id="Supersonic_Bot">
 <a class="shot" href="/Supersonic_Bot/"><img src="/img/Supersonic_Bot.jpg" alt="슈퍼소닉 봇 화면" width="640" height="336" loading="lazy"></a>
@@ -151,7 +151,7 @@
 <h3><a href="/Shader_Pilot/">셰이더 파일럿</a></h3>
 <p>한 장의 프래그먼트 셰이더로 그린 협곡을 날며 빛의 게이트를 통과하는 비행 게임. Gemini가 세계(색·지형·안개·오로라)를 만들고, 비행 중 무전 명령으로 셰이더를 실시간 조종합니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 10가지</summary><dl><dt>🌄 레이마칭 협곡</dt><dd>폴리곤·텍스처 없이 GLSL 프래그먼트 셰이더 하나로 지형·수면·용암·하늘·별·오로라·게이트를 매 프레임 계산 (WebGL2)</dd><dt>🛫 아케이드 비행</dt><dd>90초, 3개 섹터. 빛의 게이트 통과 = 점수, 연속 통과 = 콤보(최대 x8), 부스트, 실드 3칸</dd><dt>✨ AI 세계 생성</dt><dd>&quot;보랏빛 사막 위 두 개의 달&quot;처럼 적으면 Gemini가 색 6개·안개·지형 높이·거칠기·협곡 폭·수면·태양 고도 등 셰이더 유니폼 17개를 구조화 출력(JSON)으로 설계</dd><dt>📻 무전으로 셰이더 조종</dt><dd>비행 중 &quot;노을로 바꿔&quot;, &quot;협곡에 물을 채워&quot;라고 보내면 Gemini가 바꿀 유니폼만 골라 응답 → 2초에 걸쳐 부드럽게 변신</dd><dt>📝 AI 디브리핑</dt><dd>비행 기록(게이트·통과율·콤보·충돌·무전 명령)을 Gemini가 분석해 S/A/B/C 등급과 팁 3개</dd><dt>🧭 자동비행</dt><dd>P 키로 자동비행(게이트 점수 절반) — 경치 감상용</dd><dt>🔌 키 없이 플레이</dt><dd>프리셋 세계 4개 + 오프라인 부조종사(키워드 규칙)로 무전 기능까지 동작, ?demo는 Gemini 응답 예시 포함</dd><dt>🔊 효과음·음악</dt><dd>음원 파일 없이 WebAudio로 엔진음·게이트음·아르페지오 합성</dd><dt>📱 모바일</dt><dd>화면 드래그로 조종, 부스트 버튼, 반응형 HUD</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd></dl></details>
-<p class="links"><a href="/Shader_Pilot/">실행</a><a href="/Shader_Pilot/?demo">데모</a><a href="https://youtu.be/Z9qvEgEROBs">영상</a><a href="https://github.com/djai32521/Shader_Pilot">소스</a></p>
+<p class="links"><a href="/Shader_Pilot/">실행</a><a href="/Shader_Pilot/?demo">데모</a><a href="https://dijoy.tistory.com/126">제작 글</a><a href="https://youtu.be/Z9qvEgEROBs">영상</a><a href="https://github.com/djai32521/Shader_Pilot">소스</a></p>
 </article>
 <article class="card" id="TopoTanks">
 <a class="shot" href="/TopoTanks/"><img src="/img/TopoTanks.jpg" alt="토포탱크 화면" width="640" height="336" loading="lazy"></a>
@@ -165,7 +165,7 @@
 <h3><a href="/Run_Chase/">런 체이스</a></h3>
 <p>공 18개 안에 목표 점수를 쫓는 3D 아케이드 크리켓. 타이밍에 맞춰 스윙하고 방향을 골라 4점·6점을 노리세요. Gemini가 경기 시나리오를 짜고 공 하나하나를 실시간으로 해설합니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 11가지</summary><dl><dt>🏟️ 3D 경기장</dt><dd>Three.js로 만든 원형 필드(줄무늬 잔디)·피치·스텀프·관중석·조명탑·광고판, 타자 뒤 중계 카메라 → 타구를 따라가는 하이 앵글</dd><dt>⏱️ 타이밍 스윙</dt><dd>공이 도착하는 순간을 알려 주는 타격 원, ±45ms 퍼펙트 / ±100ms 굿 / ±170ms 빠름·늦음, 빗맞으면 뒤로 튀는 엣지</dd><dt>↔️ 방향·띄워 치기</dt><dd>←/→로 오프/레그 방향, ↑를 누른 채 치면 띄워 치기 — 날아서 넘기면 6점, 수비수 손에 떨어지면 캐치 아웃</dd><dt>⚾ 투구 3종</dt><dd>속구·스윙(공중에서 휨)·스핀(바운드 후 꺾임) × 요커·굿 렝스·숏 볼, 피치 상태(평평/잔디/건조)에 따라 휨·회전량 변화</dd><dt>🏃 수비 AI</dt><dd>가까운 수비수 2명이 낙구 지점으로 달려가 캐치·필딩, 공을 잡은 시간·거리로 1~3점 계산</dd><dt>✨ AI 시나리오</dt><dd>&quot;비 오는 결승전&quot;처럼 적으면 Gemini가 가상의 두 팀·경기장·날씨·목표 점수·남은 공·위켓·피치·투수 3명을 구조화 출력으로 설계</dd><dt>🎙️ AI 생중계</dt><dd>공마다 결과(JSON)를 보내면 Gemini 캐스터가 1~2문장 실황 해설 + 흥분도 + 기록 한 줄, 브라우저 음성(TTS)으로 읽어 줌</dd><dt>📰 AI 경기 리포트</dt><dd>공별 기록 전체로 헤드라인·요약·MVP 장면·조작 팁 3개</dd><dt>🔌 키 없이 플레이</dt><dd>기본 시나리오 + 내장 해설 문장, ?demo는 Gemini 응답 예시 포함</dd><dt>📱 모바일</dt><dd>◀ ▶ 방향, ⤴ 띄우기 토글, 🏏 스윙 버튼</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd></dl></details>
-<p class="links"><a href="/Run_Chase/">실행</a><a href="/Run_Chase/?demo">데모</a><a href="https://youtu.be/-_g2K9n25_s">영상</a><a href="https://github.com/djai32521/Run_Chase">소스</a></p>
+<p class="links"><a href="/Run_Chase/">실행</a><a href="/Run_Chase/?demo">데모</a><a href="https://dijoy.tistory.com/128">제작 글</a><a href="https://youtu.be/-_g2K9n25_s">영상</a><a href="https://github.com/djai32521/Run_Chase">소스</a></p>
 </article>
 <article class="card" id="Hole_In_One">
 <a class="shot" href="/Hole_In_One/"><img src="/img/Hole_In_One.jpg" alt="홀인원 미니골프 화면" width="640" height="336" loading="lazy"></a>
@@ -200,7 +200,7 @@
 <h3><a href="/Chess_Chat/">수다 체스</a></h3>
 <p>겁 많은 왕, 허세 기사, 시 읊는 주교, 여왕을 꿈꾸는 졸… 32개 기물에게 성격이 있는 체스. 수를 두면 기물들이 떠들고, 아무 기물에게나 말을 걸어 작전을 물어볼 수 있어요. Gemini가 대사를 만듭니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 12가지</summary><dl><dt>♟️ 진짜 체스</dt><dd>자체 엔진: 합법 수 생성, 캐슬링·앙파상·승급, 체크메이트·스테일메이트·50수·3회 반복·기물 부족 판정</dd><dt>🤖 AI 상대</dt><dd>알파베타 탐색 + 정지 탐색(quiescence) 엔진, 쉬움/보통/어려움 3단계</dd><dt>👥 2인 플레이</dt><dd>같은 기기에서 번갈아 두는 로컬 2인 모드</dd><dt>🎭 32개 캐릭터</dt><dd>기물마다 이름·성격·말버릇(예: 갤럽 경 &quot;내 전설을 들어 보게.&quot;)</dd><dt>💬 기물과 대화</dt><dd>아무 기물이나 클릭 → 채팅. &quot;어디로 갈까?&quot;를 물으면 엔진이 계산한 그 기물의 최선 수 + 설명, ▶ 이 수 두기 버튼</dd><dt>🗨️ 체스판 수다</dt><dd>수를 둘 때마다 움직인 기물·잡힌 기물·체크당한 왕이 말풍선으로 한마디 (AI 수다 켜면 Gemini가 실시간 생성)</dd><dt>📰 대국 후일담</dt><dd>대국이 끝나면 Gemini가 기보를 읽고 MVP와 기물 인터뷰를 구조화 출력(JSON)으로 작성</dd><dt>🧊 3D 보기</dt><dd>CSS 3D 원근 회전으로 기물이 서 있는 입체 보드</dd><dt>🔊 효과음</dt><dd>음원 파일 없이 WebAudio로 직접 합성</dd><dt>📱 모바일</dt><dd>터치로 기물 선택·이동, 반응형 레이아웃</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd><dt>🔒 개인정보</dt><dd>서버 없음. API 키는 브라우저 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Chess_Chat/">실행</a><a href="/Chess_Chat/?demo">데모</a><a href="https://youtu.be/tBTP1yHRBKY">영상</a><a href="https://github.com/djai32521/Chess_Chat">소스</a></p>
+<p class="links"><a href="/Chess_Chat/">실행</a><a href="/Chess_Chat/?demo">데모</a><a href="https://dijoy.tistory.com/122">제작 글</a><a href="https://youtu.be/tBTP1yHRBKY">영상</a><a href="https://github.com/djai32521/Chess_Chat">소스</a></p>
 </article>
 <article class="card" id="Nonogram_AI">
 <a class="shot" href="/Nonogram_AI/"><img src="/img/Nonogram_AI.jpg" alt="AI 노노그램 화면" width="640" height="336" loading="lazy"></a>
@@ -263,7 +263,7 @@
 <h3><a href="/Guessing_Game/">스피드 설명 게임</a></h3>
 <p>화면의 단어를 금지어 없이 설명하면 AI 추리봇이 문장마다 추리해 정답을 맞히는 파티 게임. 60초 타임어택, 2팀 대결, 음성 입력(선택), AI가 설명하고 내가 맞히는 역모드까지. Gemini가 카드와 쇼 총평을 만듭니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 12가지</summary><dl><dt>🗣️ 내가 설명 → AI가 맞힘</dt><dd>설명 문장을 보낼 때마다 Gemini가 구조화 출력(guess·confidence·thought)으로 추리, 틀린 답은 기억해서 다시 말하지 않음</dd><dt>🤔 AI가 설명 → 내가 맞힘</dt><dd>7초마다 힌트가 하나씩 공개, 세 개를 다 보고도 못 맞히면 정답 공개</dd><dt>🚫 금지어 반칙</dt><dd>정답 단어나 금지어 4개를 쓰면 -1점 (한국어는 조사 붙은 형태까지 판정)</dd><dt>⏱️ 60초 타임어택</dt><dd>45/60/90초 선택, 마지막 5초 째깍 소리, 패스 가능</dd><dt>👥 2팀 대결</dt><dd>레드 팀·블루 팀이 라운드마다 교대, 총 4라운드</dd><dt>✨ AI 카드 생성</dt><dd>주제(예: 크리스마스, 우주)를 적으면 Gemini가 단어·금지어·힌트 20장을 JSON으로 생성</dd><dt>🎙️ AI MC 총평</dt><dd>게임이 끝나면 Gemini MC가 기록을 읽고 총평·명장면·팁 작성</dd><dt>🎤 음성 입력(선택)</dt><dd>Web Speech API로 말하면 문장이 끝날 때 자동 제출, 지원 안 되면 텍스트로</dd><dt>🤖 기본 추리봇</dt><dd>키가 없어도 키워드 추리봇이 맞히므로 바로 플레이 가능</dd><dt>🔊 효과음</dt><dd>WebAudio 합성 (정답 팡파르·반칙 버저·카운트다운)</dd><dt>📱 모바일 · 🌐 한/영</dt><dd>반응형, ?lang=en으로 영어 카드·추리</dd><dt>🔒 개인정보</dt><dd>서버 없음. API 키는 브라우저 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Guessing_Game/">실행</a><a href="/Guessing_Game/?demo">데모</a><a href="https://youtu.be/adN_BE7OorA">영상</a><a href="https://github.com/djai32521/Guessing_Game">소스</a></p>
+<p class="links"><a href="/Guessing_Game/">실행</a><a href="/Guessing_Game/?demo">데모</a><a href="https://dijoy.tistory.com/123">제작 글</a><a href="https://youtu.be/adN_BE7OorA">영상</a><a href="https://github.com/djai32521/Guessing_Game">소스</a></p>
 </article>
 <article class="card" id="Speed_Sketch">
 <a class="shot" href="/Speed_Sketch/"><img src="/img/Speed_Sketch.jpg" alt="스피드 스케치 화면" width="640" height="336" loading="lazy"></a>
@@ -277,7 +277,7 @@
 <h3><a href="/Six_Seven/">식스 앤 세븐</a></h3>
 <p>웹캠에 비친 내 손으로 숫자 6과 7 캐릭터를 튕겨 저글링하는 AR 게임. 손 추적이 없으면 마우스·터치·키보드로 플레이. Gemini가 미션을 만들고, 테마를 말하면 6·7 픽셀 스프라이트를 새로 그려 줍니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 9가지</summary><dl><dt>🤹 숫자 저글링</dt><dd>6으로 시작해 3번 튕기면 7이 합류. 바닥에 떨어뜨리면 하트 −1(3개), 60초 라운드</dd><dt>🔁 6-7 체인</dt><dd>6과 7을 번갈아 치면 체인이 오르고 4체인마다 점수 배수 +1</dd><dt>✋ 손 추적 AR</dt><dd>MediaPipe Hand Landmarker로 두 손(손바닥 중심)을 추적, 웹캠 화면 위에 숫자가 튕겨 다님. 손 움직임 속도가 공에 전달</dd><dt>🖱️ 대체 조작</dt><dd>마우스·손가락 위치가 곧 손, 방향키/WASD로도 이동</dd><dt>🎯 AI 미션</dt><dd>&quot;7을 편애하는 미션&quot;처럼 말하면 Gemini가 미션 3~4개(종류·목표치·문구)를 JSON으로 생성, 게임이 진행도를 실시간 추적</dd><dt>🎨 AI 스프라이트</dt><dd>&quot;수박&quot;, &quot;로봇&quot;처럼 테마를 말하면 Gemini가 6과 7의 팔레트 + 픽셀 행 스프라이트를 그려 즉시 교체</dd><dt>🔊 효과음</dt><dd>체인이 오를수록 음이 올라가는 WebAudio 합성음</dd><dt>📱 모바일 · 🌐 한/영</dt><dd>반응형, ?lang=en</dd><dt>🔒 개인정보</dt><dd>카메라 영상은 화면에만 그려지고 전송되지 않음. API 키는 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/Six_Seven/">실행</a><a href="/Six_Seven/?demo">데모</a><a href="https://youtu.be/l8k-TAXWURY">영상</a><a href="https://github.com/djai32521/Six_Seven">소스</a></p>
+<p class="links"><a href="/Six_Seven/">실행</a><a href="/Six_Seven/?demo">데모</a><a href="https://dijoy.tistory.com/121">제작 글</a><a href="https://youtu.be/l8k-TAXWURY">영상</a><a href="https://github.com/djai32521/Six_Seven">소스</a></p>
 </article>
 <article class="card" id="AI_Rhythm_Game">
 <a class="shot" href="/AI_Rhythm_Game/"><img src="/img/AI_Rhythm_Game.jpg" alt="AI 리듬 게임 화면" width="640" height="336" loading="lazy"></a>
@@ -312,7 +312,7 @@
 <h3><a href="/One_Shot_Arcade/">원샷 아케이드</a></h3>
 <p>사진 한 장을 16×16 8비트 스프라이트로 바꿔 주인공으로 만들고, 브라운관(CRT) 느낌의 미로에서 픽셀 코인을 먹으며 글리치를 피하는 레트로 아케이드 게임. Gemini가 사진을 보고 게임 제목·주인공·적 이름을 지어 줍니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 12가지</summary><dl><dt>📷 사진 → 스프라이트</dt><dd>업로드·웹캠 사진을 가운데 정사각형으로 자르고 16×16으로 축소 → 테두리와 이어진 배경을 투명 처리 → 16색 CRT 팔레트로 양자화 → 검은 외곽선. 전부 브라우저 안에서 처리</dd><dt>🎨 AI 픽셀 아트</dt><dd>이미지 모델(gemini-nano-banana-3)이 사진을 8비트 캐릭터 일러스트로 다시 그린 뒤 같은 방식으로 16×16 변환</dd><dt>🕹️ AI 오락기</dt><dd>Gemini가 사진을 보고 게임 제목·주인공 이름·광고 문구·적 4마리(이름+성격)를 구조화 출력(JSON)으로 생성</dd><dt>🌀 매번 새 미로</dt><dd>21×21 미로를 시드 기반 DFS로 파고 좌우 대칭 + 막다른 길 제거 → 스테이지마다 다른 미로</dd><dt>👻 글리치 4마리</dt><dd>추격형 · 앞질러 막기형 · 무작위형 · 구석 지킴형. 처음 4초는 흩어지기</dd><dt>⚡ 전원 코인</dt><dd>네 귀퉁이의 큰 코인을 먹으면 6초간 글리치를 잡아먹을 수 있음(200→400→800→1600점)</dd><dt>📺 AI 해설</dt><dd>게임이 끝나면 점수·스테이지·잡은 글리치 수를 읽고 오락실 해설자처럼 3문장 중계 + 등급(S~D)</dd><dt>🐱 기본 캐릭터</dt><dd>사진이 없어도 고양이·로봇·슬라임 프리셋으로 바로 플레이</dd><dt>🔊 효과음</dt><dd>음원 파일 없이 WebAudio로 칩튠 효과음 합성</dd><dt>📱 모바일</dt><dd>스와이프 + 화면 방향 패드, 반응형 레이아웃</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd><dt>🔒 개인정보</dt><dd>서버 없음. 사진은 AI 버튼을 누를 때만 Gemini로 전송, API 키는 브라우저 localStorage에만 저장</dd></dl></details>
-<p class="links"><a href="/One_Shot_Arcade/">실행</a><a href="/One_Shot_Arcade/?demo">데모</a><a href="https://youtu.be/SCWVDcW9FqM">영상</a><a href="https://github.com/djai32521/One_Shot_Arcade">소스</a></p>
+<p class="links"><a href="/One_Shot_Arcade/">실행</a><a href="/One_Shot_Arcade/?demo">데모</a><a href="https://dijoy.tistory.com/124">제작 글</a><a href="https://youtu.be/SCWVDcW9FqM">영상</a><a href="https://github.com/djai32521/One_Shot_Arcade">소스</a></p>
 </article></div></section>
 <section id="world"><h2>건설·탐험 <span>7</span></h2><p class="lead">세계를 돌아다니거나 마을과 도시를 키우는 게임입니다.</p><div class="grid"><article class="card" id="Alpine_Peak_Tycoon">
 <a class="shot" href="/Alpine_Peak_Tycoon/"><img src="/img/Alpine_Peak_Tycoon.jpg" alt="알파인 피크 화면" width="640" height="336" loading="lazy"></a>
@@ -333,7 +333,7 @@
 <h3><a href="/Sky_Metropolis/">스카이 메트로폴리스</a></h3>
 <p>구름 위 떠 있는 섬에 도로를 깔고 주거·상업·공업 구역을 지정해 하늘 도시를 키우는 아이소메트릭 3D 도시 건설 게임. Gemini가 시장의 목표를 내고 도시 뉴스를 씁니다. 무료, 설치 없음, 한국어/영어.</p>
 <details><summary>주요 기능 10가지</summary><dl><dt>🏝️ 떠 있는 섬</dt><dd>Three.js 직교 카메라 아이소메트릭 3D, 20×20 격자 섬 + 바위 밑면 + 흘러가는 구름, 90° 회전(Q/E)·확대·이동</dd><dt>🏗️ 도시 시뮬레이션</dt><dd>도로·주거·상업·공업·공원·발전소·철거 7개 도구. 도로 옆 + 전기(발전소 반경 7칸)가 있으면 건물이 1→2→3단계로 성장</dd><dt>📊 RCI 수요</dt><dd>인구·일자리 균형으로 주거/상업/공업 수요 막대가 오르내리고, 공원은 행복도·땅값↑, 공장은 오염↑</dd><dt>🌗 낮과 밤</dt><dd>48초 주기 하루, 밤에는 창문 불빛(emissive 텍스처)이 켜짐, 자동차가 도로를 달리고 공장 굴뚝에 연기</dd><dt>🎯 AI 시장의 목표</dt><dd>도시 현황(JSON)을 Gemini에 보내면 구조화 출력으로 목표 3개(지표·목표값·보상)와 시장 연설 생성 → 달성 시 보상 자금</dd><dt>📰 AI 도시 신문</dt><dd>인구·일자리·행복도·정전·수요를 인용한 기사 3개 + 시장에게 한마디, 뉴스 티커에 반영</dd><dt>🔌 키 없이 플레이</dt><dd>기본 목표 세트 + 숫자로 쓰는 로컬 뉴스, ?demo는 Gemini 응답 예시 포함</dd><dt>💾 자동 저장</dt><dd>10일마다 localStorage에 저장, 시작 화면에서 이어하기</dd><dt>📱 모바일</dt><dd>✋ 이동 도구, 터치로 배치, 반응형 HUD</dd><dt>🌐 한국어 / English</dt><dd>기본 한국어, 상단 버튼으로 전환 (?lang=en)</dd></dl></details>
-<p class="links"><a href="/Sky_Metropolis/">실행</a><a href="/Sky_Metropolis/?demo">데모</a><a href="https://youtu.be/jPMPNsQmP58">영상</a><a href="https://github.com/djai32521/Sky_Metropolis">소스</a></p>
+<p class="links"><a href="/Sky_Metropolis/">실행</a><a href="/Sky_Metropolis/?demo">데모</a><a href="https://dijoy.tistory.com/127">제작 글</a><a href="https://youtu.be/jPMPNsQmP58">영상</a><a href="https://github.com/djai32521/Sky_Metropolis">소스</a></p>
 </article>
 <article class="card" id="Cozy_Snow_Plow">
 <a class="shot" href="/Cozy_Snow_Plow/"><img src="/img/Cozy_Snow_Plow.jpg" alt="코지 제설차 화면" width="640" height="336" loading="lazy"></a>
@@ -487,7 +487,7 @@
 <h3><a href="/Cold_Read/">콜드 리드</a></h3>
 <p>발표 원고를 붙여 넣고 가상의 임원·투자자·스피치 코치 앞에서 리허설하세요. 약한 문장에서 반박이 들어오고, 답변을 채점하고, 문장을 다듬어 줍니다. API 키 없이도 규칙 기반으로 동작하는 무료 웹앱. 한국어/영어.</p>
 <details><summary>주요 기능 8가지</summary><dl><dt>🎤 프롬프터</dt><dd>원고를 문장 단위로 크게 보여 주고 권장 속도에 맞춰 글자가 밝아짐. Space·→ 또는 자동 넘김</dd><dt>🧑‍⚖️ 패널 3명</dt><dd>임원·투자자·스피치 코치를 골라 앉히기. 신뢰도에 따라 표정과 막대가 변함</dd><dt>⚡ 반박</dt><dd>과장, 출처 없는 숫자, 모호한 말, 긴 문장, 요청 없는 마무리를 찾아 발표 도중에 질문</dd><dt>📝 답변 채점</dt><dd>숫자·이유·다음 행동·길이·말투 다섯 항목. 점수가 낮으면 한 번 더 물음</dd><dt>✍️ 문장 다듬기</dt><dd>걸리는 표현 표시, 고친 안 비교, 클릭 한 번으로 원고에 반영·되돌리기</dd><dt>📊 리포트</dt><dd>문장별 속도 그래프, 네 가지 점수, 고칠 점, 지난 리허설과 비교, .md 저장</dd><dt>🎙 마이크(선택)</dt><dd>브라우저 음성 인식을 지원하면 읽은 만큼 자동 진행, 군더더기 횟수 집계</dd><dt>📱 모바일 · 🌐 한/영</dt><dd>반응형 화면, ?lang=en</dd></dl></details>
-<p class="links"><a href="/Cold_Read/">실행</a><a href="/Cold_Read/?demo">데모</a><a href="https://youtu.be/uUSqpJWDXd4">영상</a><a href="https://github.com/djai32521/Cold_Read">소스</a></p>
+<p class="links"><a href="/Cold_Read/">실행</a><a href="/Cold_Read/?demo">데모</a><a href="https://dijoy.tistory.com/129">제작 글</a><a href="https://youtu.be/uUSqpJWDXd4">영상</a><a href="https://github.com/djai32521/Cold_Read">소스</a></p>
 </article>
 <article class="card" id="Coworking_Partner">
 <a class="shot" href="/Coworking_Partner/"><img src="/img/Coworking_Partner.jpg" alt="AI 코워킹 파트너 화면" width="640" height="336" loading="lazy"></a>
