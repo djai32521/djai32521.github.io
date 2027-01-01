@@ -13,4 +13,5 @@ h3{font-size:19px;margin:14px 0 6px}h3 a{color:var(--ink);text-decoration:none}.
 summary{cursor:pointer;font-size:15px}dl{font-size:14px;margin:8px 0}dt{font-weight:700}dd{margin:0 0 8px;color:var(--soft)}
 .card .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-block:12px 0}.links a:first-child{font-weight:700}
 .doc{max-width:720px;padding:32px 0}.doc h1{font-size:36px}.doc h2{font-size:22px;margin:32px 0 8px}
+.card .orig{font-size:14px;margin-block:10px 0}.origs{width:100%;border-collapse:collapse;font-size:15px;margin-top:20px}.origs th,.origs td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
 footer{margin-top:60px;padding-block:24px 40px;border-top:1px solid var(--line)}footer small{display:block;margin-top:12px;color:var(--soft)}
